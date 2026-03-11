@@ -1,6 +1,10 @@
 {
   "entorno": "desarrollo",
   "version": "1.0.0",
-  "tema_por_defecto": "oscuro",
+<<<<<<< HEAD
+  "tema_por_defecto": "claro",
+=======
+  "tema_por_defecto": "neon",
+>>>>>>> a0c46a5074194b8cadb2a24b3328cd73273bbfd6
   "api_endpoint": "http://localhost:3000/api/v1"
 }
